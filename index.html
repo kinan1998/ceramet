@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>    
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="noormalize.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="img">
+        <a href="#"><img src="img/ceramet-logo-with-black.png" alt width="241" height="84" title="ceramet-logo-with-black" class="logo"></a> 
+        </div>
+        </header>
+    <nav>
+        <ul class="natvigation">
+            <li class="line"><a href="#">Home</a></li>
+            <li class="line"><a href="#">About</a></li>
+            <li class="menu1">
+                <a href="#">products & services</a>
+                <ul class="products"> 
+                    <li data-size ="60"><a href="#">Self-lubricating Material</a></li>
+                    <li><a href="#">Technical Specifications</a></li>
+                    <li><a href="#">Sintered Filters </a></li>
+                    <li><a href="#">Application Engineering</a></li>
+                    </ul> 
+            </li>
+            <li class="line"><a href="#">quality assurance</a></li>
+            <li class="menu2">
+                <a href="#">industries</a>
+                <ul class="industries">
+                    <li data-size ="60"><a href="#">Hydropower</a></li>
+                    <li><a href="#">Wind</a></li>
+                    <li><a href="#">Steel & Primary Metals</a></li>
+                    <li><a href="#">Gas & Steam Turbines</a></li>
+                    <li><a href="#">Mining & consection</a></li>
+                    <li><a href="#">Rail</a></li>
+                    <li><a href="#">Offshore & Marine</a></li>
+                    <li><a href="#">Oil & Gas</a></li>
+                    <li><a href="#">Injection Moulding</a></li>
+                    <li><a href="#">tire & Rubber</a></li>
+                    <li><a href="#">Agriculture</a></li>
+                </ul>
+            </li>        
+            <li class="line"><a href="#">downloads</a></li>
+            <li class="line"><a href="#">contacts</a></li>
+        </ul>
+        <!-- <span class="material-symbols-outlined">
+menu
+</span>
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars" onclick="toggleMenu()"></i>
+        </div> -->
+    </nav>
+
+    <span class="menu-icon" onclick="openNav()">☰</span>
+
+
+    <div id="myNav" class="overlay">
+    <span class="closebtn" onclick="closeNav()">&times;</span>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li>
+        <a href="#">products & services ▾</a>
+        <ul class="submenu">
+            <li><a href="#">elf-lubricating Material</a></li>
+            <li><a href="#">Technical Specifications</a></li>
+        </ul>
+        </li>
+        <li><a href="#">quality assurance</a></li>
+        <li>
+        <a href="#">Hydropower ▾</a>
+        <ul class="submenu">
+            <li><a href="#">Wind</a></li>
+            <li><a href="#">Steel & Primary Metals</a></li>
+            <li><a href="#">Gas & Steam Turbines</a></li>
+        </ul>
+        </li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    </div>
+
+
+
+
+
+    <script>
+        let menuList = document.getElementById("menuList")
+        menuList.style.maxHeight = "0px";
+        
+        function toggleMenu(){
+            if(menuList.style.maxHeight == "0px")
+            {
+                menuList.style.maxHeight = "300px";
+            }
+            else{
+                menuList.style.maxHeight = "0px";
+            }
+        }
+    
+    </script>
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/f8e1a90484.js" crossorigin="anonymous"></script>
+    
+</body>
+</html>

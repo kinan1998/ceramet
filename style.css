@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    min-height: 100vh;
+    background: white;
+    position: relative;
+}
+header{
+    height: 150px;
+    background-color: #12100b;
+    position: relative;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    padding: 3% 043px;
+}
+ul {
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    list-style: none;    
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background: #f1f5f8;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    height: 70px;
+}
+
+nav .natvigation{
+    width: 100%;
+    background: #ffee00;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 0px 10px;
+    min-height: 40px;
+}
+
+nav .natvigation > li{
+    color: #000000;
+    padding: 10px 10px;
+    float: left;
+    list-style-type: none;
+}
+
+nav .natvigation > li a{
+    text-decoration: none;
+    color: #000000;
+    position: relative;
+    white-space: nowrap;
+    padding: 1px 11px;
+}
+.natvigation .menu1{
+    position: relative;
+}
+.natvigation .menu2{
+    position: relative;
+}
+.natvigation .menu1 .products{
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 200px;
+    background: rgba(0, 0, 0, 0.075);
+    padding: 10px;
+    -webkit-box-align : 0 1px 4px rgba(0, 0, 5);
+    display: none;
+
+}
+.natvigation .menu1 .products li{
+    padding: 10px;
+}
+.natvigation .menu1 .products li a{
+    padding: 10px;
+    clear: #c7c6c6;
+    text-decoration: none;
+    text-align: center;
+}
+.natvigation .menu1 .products li a:hover{
+    background: #5f5e5e ;
+}
+.natvigation .menu2 .industries{
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 200px;
+    background: rgba(0, 0, 0, 0.075);
+    padding: 10px;
+    -webkit-box-align : 0 1px 4px rgba(0, 0, 5);
+    display: none;
+}
+.natvigation .menu2 .industries li{
+    padding: 10px;
+}
+.natvigation .menu2 .industries li a{
+    padding: 10px;
+    clear: #c7c6c6;
+    text-decoration: none;
+}
+.natvigation .menu2 .industries li a:hover{
+    background: #5f5e5e ;
+}
+.natvigation .menu1 .products ::before {
+    content: "";
+    height: 0;
+    width: 0;
+    position: absolute;
+    left: 49px;
+    top: -8px;
+}
+
+.natvigation .menu2 .industries ::before {
+    content: "";
+    height: 0;
+    width: 0;
+    position: absolute;
+    left: 49px;
+    top: -8px;
+}
+.natvigation .menu1:hover .products{
+    display: block;
+    font-size: 15px;
+    text-align: -webkit-match-parent;
+
+
+}
+.natvigation .menu2:hover .industries{
+    display: block;
+    font-size: 15px;
+    text-align: -webkit-match-parent;
+
+}
+.line::after{
+    content: "";
+    display: block;
+    width: 0px;
+    height: 4px;
+    background: #000000;
+    transition: width 1.2s;
+}
+.line:hover::after{
+    width: 100%;
+    transition: width 1.2s;
+}
+.menu1::after{
+    content: "";
+    display: block;
+    width: 0px;
+    height: 4px;
+    background: #000000;
+    transition: width 1.2s;
+}
+.menu1:hover::after{
+    width: 100%;
+    transition: width 1.2s;
+}
+.menu2::after{
+    content: "";
+    display: block;
+    width: 0px;
+    height: 4px;
+    background: #000000;
+    transition: width 3s;
+}
+.menu2:hover::after{
+    width: 100%;
+    transition: width 3s;
+}
+.menu-icon{
+    display: none;
+}
+
+.menu-icon i{
+    color: #fff;
+    font-size: 30px;
+}
+
+@media (max-width:600px) {
+    nav ul{
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        text-align: center;
+        background: #ffe603;
+        gap: 0;
+        overflow: hidden;
+    }
+    nav ul li{
+        padding: 20px;
+        padding-top: 0;
+    }
+    .menu-icon{
+        display: block;
+    }
+    #menuList{
+        transition: all 0.5s;
+    }
+}
+.container{
+    padding: 10px 30px;
+    background: black;
+    min-height: 100vh;
+    width: 100%;
+}
+/* header{
+    height: 150px;
+    background-color: #12100b;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    padding: 3% 043px;
+} */
+header .img{
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0,0.95);
+    overflow-x: hidden;
+    transition: 0.5s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+    .overlay a {
+    color: white;
+    font-size: 36px;
+    text-decoration: none;
+    margin: 20px;
+    display: block;
+    }
+
+    .overlay a:hover {
+    color: #f39c12;
+    }
+
+    .overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    font-size: 40px;
+    cursor: pointer;
+    }
+
+    /* Responsive Styling
+    @media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+    .menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    }
+    } */
+    div ul li ul.submenu {
+    display: none;
+    position: absolute;
+    background: #1f1c1c;
+    padding: 10px;
+    list-style: none;
+    margin: 0;
+    top: 100%;
+    left: 0;
+    }
+
+    nav ul li:hover ul.submenu {
+    display: block;
+    }
+
+    nav ul li ul.submenu li {
+    margin: 5px 0;
+    }
+
+    nav ul li ul.submenu li a {
+    font-size: 16px;
+    color: white;
+    }
+    .overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0,0.95);
+    overflow-x: hidden;
+    transition: 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    }
+
+    .overlay ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    }
+
+    .overlay ul li {
+    margin: 20px 0;
+    position: relative;
+    }
+
+    .overlay ul li a {
+    color: white;
+    font-size: 36px;
+    text-decoration: none;
+    }
+
+    .overlay ul li a:hover {
+    color: #f39c12;
+    }
+
+
+    .overlay ul li ul.submenu {
+    display: none;
+    margin-top: 10px;
+    padding: 0;
+    }
+
+    .overlay ul li.open ul.submenu {
+    display: block;
+    }
+
+    .overlay ul li ul.submenu li a {
+    font-size: 24px;
+    color: #ddd;
+    }
+
+    .overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    font-size: 40px;
+    cursor: pointer;
+    color: white;
+    }
+
+
+    @media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+    }
